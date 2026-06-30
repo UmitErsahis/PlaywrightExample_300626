@@ -1,0 +1,614 @@
+- generic [ref=f1e2]:
+  - region "Skip to main content":
+    - link "Skip to main content" [ref=f1e3] [cursor=pointer]:
+      - /url: "#__docusaurus_skipToContent_fallback"
+  - navigation "Main" [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - link "Playwright logoPlaywright logo Playwright" [ref=f1e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f1e8]:
+            - img "Playwright logo" [ref=f1e9]
+            - img "Playwright logo" [ref=f1e10]
+          - generic [ref=f1e11]: Playwright
+        - link "Docs" [ref=f1e12] [cursor=pointer]:
+          - /url: /docs/intro
+        - link "MCP" [ref=f1e13] [cursor=pointer]:
+          - /url: /mcp/introduction
+        - link "CLI" [ref=f1e14] [cursor=pointer]:
+          - /url: /agent-cli/introduction
+        - link "API" [ref=f1e15] [cursor=pointer]:
+          - /url: /docs/api/class-playwright
+        - button "Node.js" [ref=f1e17] [cursor=pointer]
+      - generic [ref=f1e18]:
+        - link "GitHub repository" [ref=f1e19] [cursor=pointer]:
+          - /url: https://github.com/microsoft/playwright
+        - link "Discord server" [ref=f1e20] [cursor=pointer]:
+          - /url: https://aka.ms/playwright/discord
+        - button "Switch between dark and light mode (currently system mode)" [disabled] [ref=f1e22]:
+          - img [ref=f1e23]
+        - button "Search (Meta+k)" [ref=f1e26] [cursor=pointer]:
+          - generic [ref=f1e27]:
+            - img [ref=f1e28]
+            - generic [ref=f1e31]: Search
+  - generic [ref=f1e34]:
+    - complementary [ref=f1e35]:
+      - navigation "Docs sidebar" [ref=f1e38]:
+        - list [ref=f1e39]:
+          - listitem [ref=f1e40]:
+            - link "Introduction" [ref=f1e41] [cursor=pointer]:
+              - /url: /mcp/introduction
+              - generic "Introduction" [ref=f1e42]
+          - listitem [ref=f1e43]:
+            - button "Getting Started" [expanded] [ref=f1e45] [cursor=pointer]:
+              - generic "Getting Started" [ref=f1e46]
+            - list [ref=f1e47]:
+              - listitem [ref=f1e48]:
+                - link "Installation" [ref=f1e49] [cursor=pointer]:
+                  - /url: /mcp/installation
+                  - generic "Installation" [ref=f1e50]
+              - listitem [ref=f1e51]:
+                - button "Client Setup" [ref=f1e53] [cursor=pointer]:
+                  - generic "Client Setup" [ref=f1e54]
+          - listitem [ref=f1e55]:
+            - button "Core Concepts" [expanded] [ref=f1e57] [cursor=pointer]:
+              - generic "Core Concepts" [ref=f1e58]
+            - list [ref=f1e59]:
+              - listitem [ref=f1e60]:
+                - link "Snapshots" [ref=f1e61] [cursor=pointer]:
+                  - /url: /mcp/snapshots
+                  - generic "Snapshots" [ref=f1e62]
+              - listitem [ref=f1e63]:
+                - link "Capabilities" [ref=f1e64] [cursor=pointer]:
+                  - /url: /mcp/capabilities
+                  - generic "Capabilities" [ref=f1e65]
+              - listitem [ref=f1e66]:
+                - link "Vision Mode" [ref=f1e67] [cursor=pointer]:
+                  - /url: /mcp/vision-mode
+                  - generic "Vision Mode" [ref=f1e68]
+          - listitem [ref=f1e69]:
+            - button "Browser Automation" [expanded] [ref=f1e71] [cursor=pointer]:
+              - generic "Browser Automation" [ref=f1e72]
+            - list [ref=f1e73]:
+              - listitem [ref=f1e74]:
+                - link "Navigation" [ref=f1e75] [cursor=pointer]:
+                  - /url: /mcp/tools/navigation
+                  - generic "Navigation" [ref=f1e76]
+              - listitem [ref=f1e77]:
+                - link "Interaction" [ref=f1e78] [cursor=pointer]:
+                  - /url: /mcp/tools/interaction
+                  - generic "Interaction" [ref=f1e79]
+              - listitem [ref=f1e80]:
+                - link "Forms" [ref=f1e81] [cursor=pointer]:
+                  - /url: /mcp/tools/forms
+                  - generic "Forms" [ref=f1e82]
+              - listitem [ref=f1e83]:
+                - link "Keyboard & Mouse" [ref=f1e84] [cursor=pointer]:
+                  - /url: /mcp/tools/keyboard-mouse
+                  - generic "Keyboard & Mouse" [ref=f1e85]
+              - listitem [ref=f1e86]:
+                - link "Tabs" [ref=f1e87] [cursor=pointer]:
+                  - /url: /mcp/tools/tabs
+                  - generic "Tabs" [ref=f1e88]
+              - listitem [ref=f1e89]:
+                - link "Dialogs" [ref=f1e90] [cursor=pointer]:
+                  - /url: /mcp/tools/dialogs
+                  - generic "Dialogs" [ref=f1e91]
+              - listitem [ref=f1e92]:
+                - link "Waiting" [ref=f1e93] [cursor=pointer]:
+                  - /url: /mcp/tools/waiting
+                  - generic "Waiting" [ref=f1e94]
+          - listitem [ref=f1e95]:
+            - button "Network & Storage" [expanded] [ref=f1e97] [cursor=pointer]:
+              - generic "Network & Storage" [ref=f1e98]
+            - list [ref=f1e99]:
+              - listitem [ref=f1e100]:
+                - link "Network & Mocking" [ref=f1e101] [cursor=pointer]:
+                  - /url: /mcp/tools/network-mocking
+                  - generic "Network & Mocking" [ref=f1e102]
+              - listitem [ref=f1e103]:
+                - link "Storage & Authentication" [ref=f1e104] [cursor=pointer]:
+                  - /url: /mcp/tools/storage
+                  - generic "Storage & Authentication" [ref=f1e105]
+          - listitem [ref=f1e106]:
+            - button "Developer Tools" [expanded] [ref=f1e108] [cursor=pointer]:
+              - generic "Developer Tools" [ref=f1e109]
+            - list [ref=f1e110]:
+              - listitem [ref=f1e111]:
+                - link "Console" [ref=f1e112] [cursor=pointer]:
+                  - /url: /mcp/tools/console
+                  - generic "Console" [ref=f1e113]
+              - listitem [ref=f1e114]:
+                - link "Screenshots" [ref=f1e115] [cursor=pointer]:
+                  - /url: /mcp/tools/screenshots
+                  - generic "Screenshots" [ref=f1e116]
+              - listitem [ref=f1e117]:
+                - link "Code Execution" [ref=f1e118] [cursor=pointer]:
+                  - /url: /mcp/tools/code-execution
+                  - generic "Code Execution" [ref=f1e119]
+              - listitem [ref=f1e120]:
+                - link "Tracing" [ref=f1e121] [cursor=pointer]:
+                  - /url: /mcp/tools/tracing
+                  - generic "Tracing" [ref=f1e122]
+              - listitem [ref=f1e123]:
+                - link "Testing & Assertions" [ref=f1e124] [cursor=pointer]:
+                  - /url: /mcp/tools/assertions
+                  - generic "Testing & Assertions" [ref=f1e125]
+              - listitem [ref=f1e126]:
+                - link "PDF Export" [ref=f1e127] [cursor=pointer]:
+                  - /url: /mcp/tools/pdf
+                  - generic "PDF Export" [ref=f1e128]
+          - listitem [ref=f1e129]:
+            - link "Video Recording" [ref=f1e130] [cursor=pointer]:
+              - /url: /mcp/tools/video
+              - generic "Video Recording" [ref=f1e131]
+          - listitem [ref=f1e132]:
+            - button "Sessions" [expanded] [ref=f1e134] [cursor=pointer]:
+              - generic "Sessions" [ref=f1e135]
+            - list [ref=f1e136]:
+              - listitem [ref=f1e137]:
+                - link "Profile & State" [ref=f1e138] [cursor=pointer]:
+                  - /url: /mcp/configuration/user-profile
+                  - generic "Profile & State" [ref=f1e139]
+              - listitem [ref=f1e140]:
+                - link "Connecting to Browsers" [ref=f1e141] [cursor=pointer]:
+                  - /url: /mcp/configuration/browser-extension
+                  - generic "Connecting to Browsers" [ref=f1e142]
+          - listitem [ref=f1e143]:
+            - link "Configuration" [ref=f1e144] [cursor=pointer]:
+              - /url: /mcp/configuration/options
+              - generic "Configuration" [ref=f1e145]
+    - main [ref=f1e146]:
+      - generic [ref=f1e148]:
+        - generic [ref=f1e150]:
+          - article [ref=f1e151]:
+            - navigation "Breadcrumbs" [ref=f1e152]:
+              - list [ref=f1e153]:
+                - listitem [ref=f1e154]:
+                  - link "Home page" [ref=f1e155] [cursor=pointer]:
+                    - /url: /
+                    - img [ref=f1e156]
+                - listitem [ref=f1e158]:
+                  - generic [ref=f1e159]: Introduction
+            - generic [ref=f1e160]:
+              - heading "Playwright MCP" [level=1] [ref=f1e162]
+              - paragraph [ref=f1e163]:
+                - text: A
+                - link "Model Context Protocol" [ref=f1e164] [cursor=pointer]:
+                  - /url: https://modelcontextprotocol.io
+                - text: server that provides browser automation capabilities using Playwright. Enables LLMs to interact with web pages through structured accessibility snapshots — no vision models required.
+              - heading "ExampleDirect link to Example" [level=2] [ref=f1e165]:
+                - text: Example
+                - link "Direct link to Example" [ref=f1e166] [cursor=pointer]:
+                  - /url: "#example"
+                  - text: "#"
+              - code [ref=f1e170]:
+                - generic [ref=f1e171]: "You: Navigate to https://demo.playwright.dev/todomvc and add \"Buy groceries\"."
+                - generic [ref=f1e173]: "→ browser_navigate { url: \"https://demo.playwright.dev/todomvc\" }"
+                - generic [ref=f1e174]: → browser_snapshot
+                - generic [ref=f1e176]: "- heading \"todos\" [level=1]"
+                - generic [ref=f1e177]: "- textbox \"What needs to be done?\" [ref=e5]"
+                - generic [ref=f1e179]: "→ browser_type { ref: \"e5\", text: \"Buy groceries\", submit: true }"
+                - generic [ref=f1e180]: → browser_snapshot
+                - generic [ref=f1e182]: "- heading \"todos\" [level=1]"
+                - generic [ref=f1e183]: "- textbox \"What needs to be done?\" [ref=e5]"
+                - generic [ref=f1e184]: "- listitem:"
+                - generic [ref=f1e185]: "- checkbox \"Toggle Todo\" [ref=e10]"
+                - generic [ref=f1e186]: "- text: \"Buy groceries\""
+                - generic [ref=f1e187]: "- contentinfo:"
+                - generic [ref=f1e188]: "- text: \"1 item left\""
+              - paragraph [ref=f1e189]:
+                - text: The LLM reads the accessibility snapshot, finds element refs like
+                - code [ref=f1e190]: e5
+                - text: ", and uses them to interact — clicking buttons, filling forms, checking checkboxes. No screenshots or coordinate guessing needed."
+              - heading "Key FeaturesDirect link to Key Features" [level=2] [ref=f1e191]:
+                - text: Key Features
+                - link "Direct link to Key Features" [ref=f1e192] [cursor=pointer]:
+                  - /url: "#key-features"
+                  - text: "#"
+              - list [ref=f1e193]:
+                - listitem [ref=f1e194]:
+                  - strong [ref=f1e195]: Snapshot-based
+                  - text: — operates on the accessibility tree, not pixels. Each interactive element gets a unique ref for deterministic interaction
+                - listitem [ref=f1e196]:
+                  - strong [ref=f1e197]: LLM-friendly
+                  - text: — structured text output that LLMs parse naturally, ~200-400 tokens per snapshot vs thousands for DOM/screenshots
+                - listitem [ref=f1e198]:
+                  - strong [ref=f1e199]: Cross-browser
+                  - text: — Chrome, Firefox, WebKit, and Edge support
+                - listitem [ref=f1e200]:
+                  - strong [ref=f1e201]: Full automation
+                  - text: — 40+ tools covering navigation, forms, network mocking, storage, tracing, video, and more
+                - listitem [ref=f1e202]:
+                  - strong [ref=f1e203]: Persistent sessions
+                  - text: — login state and cookies preserved between sessions by default
+                - listitem [ref=f1e204]:
+                  - strong [ref=f1e205]: Works everywhere
+                  - text: — VS Code, Cursor, Windsurf, Claude Code, Claude Desktop, and any MCP client
+              - heading "Quick StartDirect link to Quick Start" [level=2] [ref=f1e206]:
+                - text: Quick Start
+                - link "Direct link to Quick Start" [ref=f1e207] [cursor=pointer]:
+                  - /url: "#quick-start"
+                  - text: "#"
+              - paragraph [ref=f1e208]: "Add the server to your MCP client:"
+              - code [ref=f1e212]:
+                - generic [ref=f1e213]: "{"
+                - generic [ref=f1e214]: "\"mcpServers\": {"
+                - generic [ref=f1e215]: "\"playwright\": {"
+                - generic [ref=f1e216]: "\"command\": \"npx\","
+                - generic [ref=f1e217]: "\"args\": [\"@playwright/mcp@latest\"]"
+                - generic [ref=f1e218]: "}"
+                - generic [ref=f1e219]: "}"
+                - generic [ref=f1e220]: "}"
+              - paragraph [ref=f1e221]:
+                - text: The browser opens in
+                - strong [ref=f1e222]: headed mode
+                - text: by default so you can see what's happening. See
+                - link "Installation" [ref=f1e223] [cursor=pointer]:
+                  - /url: /mcp/installation
+                - text: for client-specific setup.
+              - heading "Playwright MCP vs Playwright CLIDirect link to Playwright MCP vs Playwright CLI" [level=2] [ref=f1e224]:
+                - text: Playwright MCP vs Playwright CLI
+                - link "Direct link to Playwright MCP vs Playwright CLI" [ref=f1e225] [cursor=pointer]:
+                  - /url: "#playwright-mcp-vs-playwright-cli"
+                  - text: "#"
+              - table [ref=f1e226]:
+                - rowgroup [ref=f1e227]:
+                  - row "MCP Playwright CLI" [ref=f1e228]:
+                    - columnheader [ref=f1e229]
+                    - columnheader "MCP" [ref=f1e230]:
+                      - strong [ref=f1e231]: MCP
+                    - columnheader "Playwright CLI" [ref=f1e232]:
+                      - strong [ref=f1e233]:
+                        - link "Playwright CLI" [ref=f1e234] [cursor=pointer]:
+                          - /url: /agent-cli/introduction
+                - rowgroup [ref=f1e235]:
+                  - row "Best for Specialized agentic loops, exploratory automation Coding agents (Claude Code, Copilot) working with large codebases" [ref=f1e236]:
+                    - cell "Best for" [ref=f1e237]:
+                      - strong [ref=f1e238]: Best for
+                    - cell "Specialized agentic loops, exploratory automation" [ref=f1e239]
+                    - cell "Coding agents (Claude Code, Copilot) working with large codebases" [ref=f1e240]
+                  - row "How it works LLM calls MCP tools with structured parameters Agent runs shell commands" [ref=f1e241]:
+                    - cell "How it works" [ref=f1e242]:
+                      - strong [ref=f1e243]: How it works
+                    - cell "LLM calls MCP tools with structured parameters" [ref=f1e244]
+                    - cell "Agent runs shell commands" [ref=f1e245]
+                  - row "Token cost Higher — tool schemas + snapshots in context Lower — concise CLI output, skills loaded on demand" [ref=f1e246]:
+                    - cell "Token cost" [ref=f1e247]:
+                      - strong [ref=f1e248]: Token cost
+                    - cell "Higher — tool schemas + snapshots in context" [ref=f1e249]
+                    - cell "Lower — concise CLI output, skills loaded on demand" [ref=f1e250]
+                  - row "Default mode Headed Headless" [ref=f1e251]:
+                    - cell "Default mode" [ref=f1e252]:
+                      - strong [ref=f1e253]: Default mode
+                    - cell "Headed" [ref=f1e254]
+                    - cell "Headless" [ref=f1e255]
+                  - row "Setup JSON config in MCP client npm install -g @playwright/cli" [ref=f1e256]:
+                    - cell "Setup" [ref=f1e257]:
+                      - strong [ref=f1e258]: Setup
+                    - cell "JSON config in MCP client" [ref=f1e259]
+                    - cell "npm install -g @playwright/cli" [ref=f1e260]:
+                      - code [ref=f1e261]: npm install -g @playwright/cli
+              - heading "Available ToolsDirect link to Available Tools" [level=2] [ref=f1e262]:
+                - text: Available Tools
+                - link "Direct link to Available Tools" [ref=f1e263] [cursor=pointer]:
+                  - /url: "#available-tools"
+                  - text: "#"
+              - heading "CoreDirect link to Core" [level=3] [ref=f1e264]:
+                - text: Core
+                - link "Direct link to Core" [ref=f1e265] [cursor=pointer]:
+                  - /url: "#core"
+                  - text: "#"
+              - table [ref=f1e266]:
+                - rowgroup [ref=f1e267]:
+                  - row "Tool Description" [ref=f1e268]:
+                    - columnheader "Tool" [ref=f1e269]
+                    - columnheader "Description" [ref=f1e270]
+                - rowgroup [ref=f1e271]:
+                  - row "browser_navigate Navigate to a URL" [ref=f1e272]:
+                    - cell "browser_navigate" [ref=f1e273]:
+                      - code [ref=f1e274]: browser_navigate
+                    - cell "Navigate to a URL" [ref=f1e275]
+                  - row "browser_navigate_back Go back in history" [ref=f1e276]:
+                    - cell "browser_navigate_back" [ref=f1e277]:
+                      - code [ref=f1e278]: browser_navigate_back
+                    - cell "Go back in history" [ref=f1e279]
+                  - row "browser_navigate_forward Go forward in history" [ref=f1e280]:
+                    - cell "browser_navigate_forward" [ref=f1e281]:
+                      - code [ref=f1e282]: browser_navigate_forward
+                    - cell "Go forward in history" [ref=f1e283]
+                  - row "browser_reload Reload the page" [ref=f1e284]:
+                    - cell "browser_reload" [ref=f1e285]:
+                      - code [ref=f1e286]: browser_reload
+                    - cell "Reload the page" [ref=f1e287]
+                  - row "browser_snapshot Capture accessibility snapshot" [ref=f1e288]:
+                    - cell "browser_snapshot" [ref=f1e289]:
+                      - code [ref=f1e290]: browser_snapshot
+                    - cell "Capture accessibility snapshot" [ref=f1e291]
+                  - row "browser_click Click an element by ref" [ref=f1e292]:
+                    - cell "browser_click" [ref=f1e293]:
+                      - code [ref=f1e294]: browser_click
+                    - cell "Click an element by ref" [ref=f1e295]
+                  - row "browser_hover Hover over an element" [ref=f1e296]:
+                    - cell "browser_hover" [ref=f1e297]:
+                      - code [ref=f1e298]: browser_hover
+                    - cell "Hover over an element" [ref=f1e299]
+                  - row "browser_drag Drag and drop between elements" [ref=f1e300]:
+                    - cell "browser_drag" [ref=f1e301]:
+                      - code [ref=f1e302]: browser_drag
+                    - cell "Drag and drop between elements" [ref=f1e303]
+                  - row "browser_type Type text into an element" [ref=f1e304]:
+                    - cell "browser_type" [ref=f1e305]:
+                      - code [ref=f1e306]: browser_type
+                    - cell "Type text into an element" [ref=f1e307]
+                  - row "browser_fill_form Fill multiple form fields at once" [ref=f1e308]:
+                    - cell "browser_fill_form" [ref=f1e309]:
+                      - code [ref=f1e310]: browser_fill_form
+                    - cell "Fill multiple form fields at once" [ref=f1e311]
+                  - row "browser_select_option Select dropdown option" [ref=f1e312]:
+                    - cell "browser_select_option" [ref=f1e313]:
+                      - code [ref=f1e314]: browser_select_option
+                    - cell "Select dropdown option" [ref=f1e315]
+                  - row "browser_check Check a checkbox or radio" [ref=f1e316]:
+                    - cell "browser_check" [ref=f1e317]:
+                      - code [ref=f1e318]: browser_check
+                    - cell "Check a checkbox or radio" [ref=f1e319]
+                  - row "browser_uncheck Uncheck a checkbox" [ref=f1e320]:
+                    - cell "browser_uncheck" [ref=f1e321]:
+                      - code [ref=f1e322]: browser_uncheck
+                    - cell "Uncheck a checkbox" [ref=f1e323]
+                  - row "browser_press_key Press a key (Enter, Tab, etc.)" [ref=f1e324]:
+                    - cell "browser_press_key" [ref=f1e325]:
+                      - code [ref=f1e326]: browser_press_key
+                    - cell "Press a key (Enter, Tab, etc.)" [ref=f1e327]
+                  - row "browser_take_screenshot Take a PNG/JPEG screenshot" [ref=f1e328]:
+                    - cell "browser_take_screenshot" [ref=f1e329]:
+                      - code [ref=f1e330]: browser_take_screenshot
+                    - cell "Take a PNG/JPEG screenshot" [ref=f1e331]
+                  - row "browser_tabs List, create, close, switch tabs" [ref=f1e332]:
+                    - cell "browser_tabs" [ref=f1e333]:
+                      - code [ref=f1e334]: browser_tabs
+                    - cell "List, create, close, switch tabs" [ref=f1e335]
+                  - row "browser_handle_dialog Accept or dismiss dialogs" [ref=f1e336]:
+                    - cell "browser_handle_dialog" [ref=f1e337]:
+                      - code [ref=f1e338]: browser_handle_dialog
+                    - cell "Accept or dismiss dialogs" [ref=f1e339]
+                  - row "browser_file_upload Upload files" [ref=f1e340]:
+                    - cell "browser_file_upload" [ref=f1e341]:
+                      - code [ref=f1e342]: browser_file_upload
+                    - cell "Upload files" [ref=f1e343]
+                  - row "browser_close Close the browser" [ref=f1e344]:
+                    - cell "browser_close" [ref=f1e345]:
+                      - code [ref=f1e346]: browser_close
+                    - cell "Close the browser" [ref=f1e347]
+                  - row "browser_resize Resize the browser window" [ref=f1e348]:
+                    - cell "browser_resize" [ref=f1e349]:
+                      - code [ref=f1e350]: browser_resize
+                    - cell "Resize the browser window" [ref=f1e351]
+                  - row "browser_wait_for Wait for text, element, or time" [ref=f1e352]:
+                    - cell "browser_wait_for" [ref=f1e353]:
+                      - code [ref=f1e354]: browser_wait_for
+                    - cell "Wait for text, element, or time" [ref=f1e355]
+              - heading "Network & StorageDirect link to Network & Storage" [level=3] [ref=f1e356]:
+                - text: Network & Storage
+                - link "Direct link to Network & Storage" [ref=f1e357] [cursor=pointer]:
+                  - /url: "#network--storage"
+                  - text: "#"
+              - table [ref=f1e358]:
+                - rowgroup [ref=f1e359]:
+                  - row "Tool Description" [ref=f1e360]:
+                    - columnheader "Tool" [ref=f1e361]
+                    - columnheader "Description" [ref=f1e362]
+                - rowgroup [ref=f1e363]:
+                  - row "browser_network_requests List network requests" [ref=f1e364]:
+                    - cell "browser_network_requests" [ref=f1e365]:
+                      - code [ref=f1e366]: browser_network_requests
+                    - cell "List network requests" [ref=f1e367]
+                  - row "browser_route Mock network requests" [ref=f1e368]:
+                    - cell "browser_route" [ref=f1e369]:
+                      - code [ref=f1e370]: browser_route
+                    - cell "Mock network requests" [ref=f1e371]
+                  - row "browser_route_list List active mocked routes" [ref=f1e372]:
+                    - cell "browser_route_list" [ref=f1e373]:
+                      - code [ref=f1e374]: browser_route_list
+                    - cell "List active mocked routes" [ref=f1e375]
+                  - row "browser_unroute Remove mocked routes" [ref=f1e376]:
+                    - cell "browser_unroute" [ref=f1e377]:
+                      - code [ref=f1e378]: browser_unroute
+                    - cell "Remove mocked routes" [ref=f1e379]
+                  - row "browser_cookie_list/get/set/delete/clear Manage cookies" [ref=f1e380]:
+                    - cell "browser_cookie_list/get/set/delete/clear" [ref=f1e381]:
+                      - code [ref=f1e382]: browser_cookie_list/get/set/delete/clear
+                    - cell "Manage cookies" [ref=f1e383]
+                  - row "browser_localstorage_list/get/set/delete/clear Manage localStorage" [ref=f1e384]:
+                    - cell "browser_localstorage_list/get/set/delete/clear" [ref=f1e385]:
+                      - code [ref=f1e386]: browser_localstorage_list/get/set/delete/clear
+                    - cell "Manage localStorage" [ref=f1e387]
+                  - row "browser_storage_state Save cookies + localStorage to file" [ref=f1e388]:
+                    - cell "browser_storage_state" [ref=f1e389]:
+                      - code [ref=f1e390]: browser_storage_state
+                    - cell "Save cookies + localStorage to file" [ref=f1e391]
+                  - row "browser_set_storage_state Restore saved state" [ref=f1e392]:
+                    - cell "browser_set_storage_state" [ref=f1e393]:
+                      - code [ref=f1e394]: browser_set_storage_state
+                    - cell "Restore saved state" [ref=f1e395]
+              - heading "Testing & DebuggingDirect link to Testing & Debugging" [level=3] [ref=f1e396]:
+                - text: Testing & Debugging
+                - link "Direct link to Testing & Debugging" [ref=f1e397] [cursor=pointer]:
+                  - /url: "#testing--debugging"
+                  - text: "#"
+              - table [ref=f1e398]:
+                - rowgroup [ref=f1e399]:
+                  - row "Tool Description" [ref=f1e400]:
+                    - columnheader "Tool" [ref=f1e401]
+                    - columnheader "Description" [ref=f1e402]
+                - rowgroup [ref=f1e403]:
+                  - row "browser_run_code Execute Playwright code snippets" [ref=f1e404]:
+                    - cell "browser_run_code" [ref=f1e405]:
+                      - code [ref=f1e406]: browser_run_code
+                    - cell "Execute Playwright code snippets" [ref=f1e407]
+                  - row "browser_evaluate Evaluate JavaScript on the page" [ref=f1e408]:
+                    - cell "browser_evaluate" [ref=f1e409]:
+                      - code [ref=f1e410]: browser_evaluate
+                    - cell "Evaluate JavaScript on the page" [ref=f1e411]
+                  - row "browser_console_messages Get console output" [ref=f1e412]:
+                    - cell "browser_console_messages" [ref=f1e413]:
+                      - code [ref=f1e414]: browser_console_messages
+                    - cell "Get console output" [ref=f1e415]
+                  - row "browser_generate_locator Generate Playwright locator for tests" [ref=f1e416]:
+                    - cell "browser_generate_locator" [ref=f1e417]:
+                      - code [ref=f1e418]: browser_generate_locator
+                    - cell "Generate Playwright locator for tests" [ref=f1e419]
+                  - row "browser_verify_element_visible Assert element is visible" [ref=f1e420]:
+                    - cell "browser_verify_element_visible" [ref=f1e421]:
+                      - code [ref=f1e422]: browser_verify_element_visible
+                    - cell "Assert element is visible" [ref=f1e423]
+                  - row "browser_verify_text_visible Assert text is visible" [ref=f1e424]:
+                    - cell "browser_verify_text_visible" [ref=f1e425]:
+                      - code [ref=f1e426]: browser_verify_text_visible
+                    - cell "Assert text is visible" [ref=f1e427]
+                  - row "browser_start_tracing / browser_stop_tracing Record execution traces" [ref=f1e428]:
+                    - cell "browser_start_tracing / browser_stop_tracing" [ref=f1e429]:
+                      - code [ref=f1e430]: browser_start_tracing
+                      - text: /
+                      - code [ref=f1e431]: browser_stop_tracing
+                    - cell "Record execution traces" [ref=f1e432]
+                  - row "browser_start_video / browser_stop_video Record session video" [ref=f1e433]:
+                    - cell "browser_start_video / browser_stop_video" [ref=f1e434]:
+                      - code [ref=f1e435]: browser_start_video
+                      - text: /
+                      - code [ref=f1e436]: browser_stop_video
+                    - cell "Record session video" [ref=f1e437]
+                  - row "browser_pdf_save Export page as PDF" [ref=f1e438]:
+                    - cell "browser_pdf_save" [ref=f1e439]:
+                      - code [ref=f1e440]: browser_pdf_save
+                    - cell "Export page as PDF" [ref=f1e441]
+              - heading "Vision (optional)Direct link to Vision (optional)" [level=3] [ref=f1e442]:
+                - text: Vision (optional)
+                - link "Direct link to Vision (optional)" [ref=f1e443] [cursor=pointer]:
+                  - /url: "#vision-optional"
+                  - text: "#"
+              - table [ref=f1e444]:
+                - rowgroup [ref=f1e445]:
+                  - row "Tool Description" [ref=f1e446]:
+                    - columnheader "Tool" [ref=f1e447]
+                    - columnheader "Description" [ref=f1e448]
+                - rowgroup [ref=f1e449]:
+                  - row "browser_mouse_move_xy Move mouse to coordinates" [ref=f1e450]:
+                    - cell "browser_mouse_move_xy" [ref=f1e451]:
+                      - code [ref=f1e452]: browser_mouse_move_xy
+                    - cell "Move mouse to coordinates" [ref=f1e453]
+                  - row "browser_mouse_down / browser_mouse_up Mouse button press/release" [ref=f1e454]:
+                    - cell "browser_mouse_down / browser_mouse_up" [ref=f1e455]:
+                      - code [ref=f1e456]: browser_mouse_down
+                      - text: /
+                      - code [ref=f1e457]: browser_mouse_up
+                    - cell "Mouse button press/release" [ref=f1e458]
+                  - row "browser_mouse_wheel Scroll with mouse wheel" [ref=f1e459]:
+                    - cell "browser_mouse_wheel" [ref=f1e460]:
+                      - code [ref=f1e461]: browser_mouse_wheel
+                    - cell "Scroll with mouse wheel" [ref=f1e462]
+          - navigation "Docs pages" [ref=f1e463]:
+            - link "Next Installation »" [ref=f1e464] [cursor=pointer]:
+              - /url: /mcp/installation
+              - generic [ref=f1e465]: Next
+              - generic [ref=f1e466]: Installation »
+        - list [ref=f1e469]:
+          - listitem [ref=f1e470]:
+            - link "Example" [ref=f1e471] [cursor=pointer]:
+              - /url: "#example"
+          - listitem [ref=f1e472]:
+            - link "Key Features" [ref=f1e473] [cursor=pointer]:
+              - /url: "#key-features"
+          - listitem [ref=f1e474]:
+            - link "Quick Start" [ref=f1e475] [cursor=pointer]:
+              - /url: "#quick-start"
+          - listitem [ref=f1e476]:
+            - link "Playwright MCP vs Playwright CLI" [ref=f1e477] [cursor=pointer]:
+              - /url: "#playwright-mcp-vs-playwright-cli"
+          - listitem [ref=f1e478]:
+            - link "Available Tools" [ref=f1e479] [cursor=pointer]:
+              - /url: "#available-tools"
+            - list [ref=f1e480]:
+              - listitem [ref=f1e481]:
+                - link "Core" [ref=f1e482] [cursor=pointer]:
+                  - /url: "#core"
+              - listitem [ref=f1e483]:
+                - link "Network & Storage" [ref=f1e484] [cursor=pointer]:
+                  - /url: "#network--storage"
+              - listitem [ref=f1e485]:
+                - link "Testing & Debugging" [ref=f1e486] [cursor=pointer]:
+                  - /url: "#testing--debugging"
+              - listitem [ref=f1e487]:
+                - link "Vision (optional)" [ref=f1e488] [cursor=pointer]:
+                  - /url: "#vision-optional"
+  - contentinfo [ref=f1e489]:
+    - generic [ref=f1e490]:
+      - generic [ref=f1e491]:
+        - generic [ref=f1e492]:
+          - generic [ref=f1e493]: Learn
+          - list [ref=f1e494]:
+            - listitem [ref=f1e495]:
+              - link "Getting started" [ref=f1e496] [cursor=pointer]:
+                - /url: /docs/intro
+            - listitem [ref=f1e497]:
+              - link "Playwright Training(opens in new tab)" [ref=f1e498] [cursor=pointer]:
+                - /url: https://learn.microsoft.com/en-us/training/modules/build-with-playwright/
+                - text: Playwright Training
+                - img "(opens in new tab)" [ref=f1e499]
+            - listitem [ref=f1e501]:
+              - link "Learn Videos" [ref=f1e502] [cursor=pointer]:
+                - /url: /community/learn-videos
+            - listitem [ref=f1e503]:
+              - link "Feature Videos" [ref=f1e504] [cursor=pointer]:
+                - /url: /community/feature-videos
+        - generic [ref=f1e505]:
+          - generic [ref=f1e506]: Community
+          - list [ref=f1e507]:
+            - listitem [ref=f1e508]:
+              - link "Stack Overflow(opens in new tab)" [ref=f1e509] [cursor=pointer]:
+                - /url: https://stackoverflow.com/questions/tagged/playwright
+                - text: Stack Overflow
+                - img "(opens in new tab)" [ref=f1e510]
+            - listitem [ref=f1e512]:
+              - link "Discord(opens in new tab)" [ref=f1e513] [cursor=pointer]:
+                - /url: https://aka.ms/playwright/discord
+                - text: Discord
+                - img "(opens in new tab)" [ref=f1e514]
+            - listitem [ref=f1e516]:
+              - link "X(opens in new tab)" [ref=f1e517] [cursor=pointer]:
+                - /url: https://x.com/playwrightweb
+                - text: X
+                - img "(opens in new tab)" [ref=f1e518]
+            - listitem [ref=f1e520]:
+              - link "LinkedIn(opens in new tab)" [ref=f1e521] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/playwrightweb
+                - text: LinkedIn
+                - img "(opens in new tab)" [ref=f1e522]
+        - generic [ref=f1e524]:
+          - generic [ref=f1e525]: More
+          - list [ref=f1e526]:
+            - listitem [ref=f1e527]:
+              - link "GitHub(opens in new tab)" [ref=f1e528] [cursor=pointer]:
+                - /url: https://github.com/microsoft/playwright
+                - text: GitHub
+                - img "(opens in new tab)" [ref=f1e529]
+            - listitem [ref=f1e531]:
+              - link "YouTube(opens in new tab)" [ref=f1e532] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UC46Zj8pDH5tDosqm1gd7WTg
+                - text: YouTube
+                - img "(opens in new tab)" [ref=f1e533]
+            - listitem [ref=f1e535]:
+              - link "Blog(opens in new tab)" [ref=f1e536] [cursor=pointer]:
+                - /url: https://dev.to/playwright
+                - text: Blog
+                - img "(opens in new tab)" [ref=f1e537]
+            - listitem [ref=f1e539]:
+              - link "Ambassadors" [ref=f1e540] [cursor=pointer]:
+                - /url: /community/ambassadors
+            - listitem [ref=f1e541]:
+              - link "Microsoft Privacy Statement(opens in new tab)" [ref=f1e542] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+                - text: Microsoft Privacy Statement
+                - img "(opens in new tab)" [ref=f1e543]
+      - generic [ref=f1e546]: Copyright © 2026 Microsoft

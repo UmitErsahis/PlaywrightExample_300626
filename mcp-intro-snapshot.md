@@ -1,0 +1,17 @@
+- generic [ref=f1e2]:
+  - region "Skip to main content":
+    - link "Skip to main content" [ref=f1e3] [cursor=pointer]:
+      - /url: "#__docusaurus_skipToContent_fallback"
+  - navigation "Main" [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]
+      - generic [ref=f1e18]
+  - generic [ref=f1e34]:
+    - complementary [ref=f1e35]:
+      - navigation "Docs sidebar" [ref=f1e38]
+    - main [ref=f1e146]:
+      - generic [ref=f1e148]
+  - contentinfo [ref=f1e489]:
+    - generic [ref=f1e490]:
+      - generic [ref=f1e491]
+      - generic [ref=f1e546]: Copyright © 2026 Microsoft
